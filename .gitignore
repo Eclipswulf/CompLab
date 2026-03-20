@@ -1,0 +1,10 @@
+.idea/
+cmake-build-*/
+build/
+out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.vcxproj*
+*.sln
